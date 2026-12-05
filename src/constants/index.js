@@ -783,6 +783,49 @@ const events = [
     ],
     image: "ai_event.jpeg"
   },
+  {
+    name: "Prompt to Product",
+    description:
+      "The seminar, led by industry expert Dishant Gandhi, explored the journey from prompt engineering to building intelligent agentic AI applications using Gemini. Participants gained insights into developing AI-powered solutions, understanding agentic workflows, and transforming ideas into practical AI products. The session provided valuable exposure to modern AI tools and real-world applications of agentic AI.",
+    tags: [
+      {
+        name: "prompt-to-product",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "agentic-ai",
+        color: "green-text-gradient",
+      },
+      {
+        name: "gemini",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: "prompt_to_product_event.png",
+  },
+
+  {
+    name: "Git, GitHub & Open Source",
+    description:
+      "Led by Sahil Kadam, Full Stack Engineer at Noun Asia, this hands-on workshop introduced students to Git, GitHub, and the open-source ecosystem. Participants explored version control, collaborative development workflows, and best practices for contributing to open-source projects. The session provided practical insights into managing code repositories, collaborating with developers, and building real-world web development projects.",
+    tags: [
+      {
+        name: "git",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "github",
+        color: "green-text-gradient",
+      },
+      {
+        name: "opensource",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: "git_github_opensource_event.png",
+  },
+
+
 ];
 
 export { services, team2024, team2025, team2026, newteammembers, oldteammembers, events };

@@ -185,4 +185,4 @@ const Team = () => {
     );
 };
 
-export default SectionWrapper(Team, "");
+export default SectionWrapper(Team, "team");
